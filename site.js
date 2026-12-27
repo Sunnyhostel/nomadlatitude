@@ -1,3 +1,4 @@
+if(location.hostname.endsWith("github.io")&&!"https://nomadlatitude.pages.dev/".includes("github.io"))location.replace("https://nomadlatitude.pages.dev/"+location.pathname.split("/").pop()+location.hash);
 {
 const b=document.querySelector('.burger'),n=document.getElementById('nav');
 b.addEventListener('click',()=>b.setAttribute('aria-expanded',n.classList.toggle('open')));
